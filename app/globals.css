@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+/* Palette sampled from the ZOAFO logo:
+   deep wave #0060b4 · sky wave / wordmark #0c88cc · laurel #00a83c · orca #181818 */
+:root {
+  --ocean: #0060b4;
+  --ocean-deep: #04345f;
+  --ocean-night: #021d36;
+  --sky: #0c88cc;
+  --sky-soft: #d9ecf7;
+  --leaf: #00a83c;
+  --leaf-deep: #00782b;
+  --leaf-soft: #dcf1e2;
+  --ink: #141a1f;
+  --ink-soft: #4a5560;
+  --paper: #f7f5ef;
+  --paper-2: #efece3;
+  --line: #dcd8cc;
+}
+
+@theme inline {
+  --color-ocean: var(--ocean);
+  --color-ocean-deep: var(--ocean-deep);
+  --color-ocean-night: var(--ocean-night);
+  --color-sky: var(--sky);
+  --color-sky-soft: var(--sky-soft);
+  --color-leaf: var(--leaf);
+  --color-leaf-deep: var(--leaf-deep);
+  --color-leaf-soft: var(--leaf-soft);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-line: var(--line);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-body);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  scrollbar-color: var(--ocean) var(--paper-2);
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-feature-settings: "ss01", "kern";
+}
+
+::selection {
+  background: var(--leaf);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--sky);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+  font-variation-settings: "SOFT" 100, "opsz" 144;
+  letter-spacing: -0.025em;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.link-underline {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+  text-decoration-color: color-mix(in oklab, currentColor 35%, transparent);
+  transition: text-decoration-color 0.3s;
+}
+.link-underline:hover {
+  text-decoration-color: currentColor;
+}
+
+/* Intro elements start hidden only when JS motion is active.
+   Fallback reveals them if the script never runs. */
+.js-motion [data-intro],
+.js-motion [data-hero-title] {
+  opacity: 0;
+  animation: intro-fallback 0.6s 2.8s forwards;
+}
+@keyframes intro-fallback {
+  to { opacity: 1; }
+}
+
+/* Ambient swell of the hero waves */
+@keyframes swell {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(-2%, 6px, 0); }
+}
+.swell { animation: swell 9s ease-in-out infinite; }
+.swell-slow { animation: swell 13s ease-in-out infinite reverse; }
+
+/* Grain over dark sections, keeps flat color from feeling digital */
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swell, .swell-slow { animation: none; }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
