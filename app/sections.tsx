@@ -261,20 +261,32 @@ export function Programs() {
               </p>
             </div>
 
-            {programs.map(({ title, points, icon: Icon, surface, sub }) => (
+            {programs.map(({ title, points, icon: Icon, image, imageAlt, imagePosition }) => (
               <article
                 key={title}
-                className={`${surface} flex w-[84vw] max-w-[26rem] shrink-0 snap-start flex-col justify-between rounded-[1.75rem] p-7 md:p-10 lg:w-[26rem] lg:max-w-none`}
+                className="relative isolate flex min-h-[28rem] w-[84vw] max-w-[26rem] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-[1.75rem] bg-ocean-night p-7 text-white md:p-10 lg:min-h-0 lg:w-[26rem] lg:max-w-none"
               >
+                <Image
+                  src={image}
+                  alt={imageAlt}
+                  fill
+                  sizes="(min-width: 1024px) 26rem, 84vw"
+                  className="-z-20 object-cover"
+                  style={{ objectPosition: imagePosition }}
+                />
+                <div
+                  className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgb(2_29_54/0.35)_0%,rgb(2_29_54/0)_28%,rgb(2_29_54/0.55)_55%,rgb(2_29_54/0.94)_100%)]"
+                  aria-hidden="true"
+                />
                 <span
                   data-panel-icon
-                  className="flex h-16 w-16 items-center justify-center rounded-full border border-current/25"
+                  className="flex h-16 w-16 items-center justify-center rounded-full border border-white/30 bg-white/10 backdrop-blur-md"
                 >
                   <Icon className="h-7 w-7" />
                 </span>
                 <div className="mt-12 lg:mt-0">
                   <h3 className="font-display text-balance text-3xl leading-[1.08] md:text-[2.35rem]">{title}</h3>
-                  <ul className={`mt-5 space-y-2 leading-snug ${sub}`}>
+                  <ul className="mt-5 space-y-2 leading-snug text-sky-soft/90">
                     {points.map((pt) => (
                       <li key={pt} className="flex gap-3">
                         <span className="mt-[0.6em] h-px w-3 shrink-0 bg-current" aria-hidden="true" />
