@@ -20,7 +20,7 @@ const sans = Instrument_Sans({
 export const metadata: Metadata = {
   title: "ZOAFO — Zan Ocean and Agro Forest Organization",
   description:
-    "Protecting Zanzibar's oceans, mangroves, and forests through community-based conservation, education, and sustainable development.",
+    "An environmental management institution protecting Zanzibar's land, oceans, mangroves, and forests through community-based conservation, education, and sustainable development.",
   keywords: [
     "ZOAFO",
     "Zanzibar",

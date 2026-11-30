@@ -223,15 +223,15 @@ export const orbit = [
   return { ...node, left: `${50 + 40 * Math.cos(a)}%`, top: `${50 + 40 * Math.sin(a)}%` };
 });
 
-export const team = [
-  "Sharif Asaa Sharif",
-  "Abdul Aziz Alawi Mussa",
-  "Jamila Said Hassan",
-  "Karama",
-  "Halima Rashid Salum",
-  "Ahmada Hashir",
-  "Abdalla Said Abdulla",
-  "Dhahira Soud Abdi",
+export const team: { name: string; role?: string; photo?: string }[] = [
+  { name: "Sharif Asaa Sharif" },
+  { name: "Abdul Aziz Alawi Mussa" },
+  { name: "Jamila Said Hassan" },
+  { name: "Karama" },
+  { name: "Halima Rashid Salum" },
+  { name: "Ahmada Hashir" },
+  { name: "Abdalla Said Abdulla" },
+  { name: "Dhahira Soud Abdi", role: "Co-founder", photo: "/images/team/dhahira-soud-abdi.jpg" },
 ];
 export const initials = (name: string) =>
   name

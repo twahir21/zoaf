@@ -18,7 +18,7 @@ export default function AboutPage() {
               About <em className="text-[#7cc6f0]">ZOAFO</em>
             </>
           }
-          intro="A non-profit, non-governmental organization working with communities across Zanzibar and Pemba."
+          intro="A non-profit environmental management institution working with communities across Zanzibar and Pemba."
           image="/images/pemba-aerial.jpg"
           imageAlt="Aerial view of Pemba Island: green forest cut by winding tidal creeks"
         />

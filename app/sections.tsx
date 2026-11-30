@@ -54,13 +54,13 @@ export function Hero() {
                 className="font-display text-balance text-[clamp(3rem,7.4vw,6rem)] font-normal leading-[0.98]"
               >
                 Protecting Zanzibar&apos;s{" "}
-                <em className="text-[#7cc6f0]">oceans</em> &amp;{" "}
-                <em className="text-[#5fdc8a]">forests</em>
+                <em className="text-[#5fdc8a]">environment</em>
               </h1>
 
               <p data-intro className="mt-8 max-w-[34rem] text-lg leading-relaxed text-sky-soft/90 md:text-xl">
-                Zan Ocean and Agro Forest Organization (ZOAFO) works with communities to conserve marine
-                ecosystems, restore mangroves, and promote sustainable development across Zanzibar and Pemba.
+                Zan Ocean and Agro Forest Organization (ZOAFO) is an environmental management institution. We
+                work with communities to conserve land, sea, and forest resources, restore mangroves, and promote
+                sustainable development across Zanzibar and Pemba.
               </p>
 
               <div data-intro className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
@@ -81,7 +81,7 @@ export function Hero() {
               <dl data-intro className="mt-14 flex flex-wrap gap-x-10 gap-y-4 border-t border-white/20 pt-6 text-sm">
                 {[
                   ["Since", "2020"],
-                  ["Based in", "Mpendae, Zanzibar"],
+                  ["Based in", "Bububu, Kibweni, Zanzibar"],
                   ["Strategic plan", "2025–2030"],
                 ].map(([k, v]) => (
                   <div key={k}>
@@ -121,8 +121,8 @@ export function About() {
               data-statement
               className="font-display mt-12 max-w-5xl text-[clamp(1.6rem,3.3vw,2.9rem)] leading-[1.22] text-white"
             >
-              ZOAFO is a non-profit, non-governmental organization established under the Societies Act No. 6 of
-              1995. We work to advance scientific understanding of biological diversity and promote the
+              ZOAFO is a non-profit, non-governmental environmental management institution established under the
+              Societies Act No. 6 of 1995. We work to advance scientific understanding of biological diversity and promote the
               sustainable utilization of natural resources across Tanzania.
             </p>
 
@@ -530,15 +530,28 @@ export function Team() {
         <section id="team" className="bg-paper py-20 md:py-28">
           <div className="mx-auto max-w-7xl px-5 sm:px-8">
             <ul className="grid grid-cols-2 gap-x-6 gap-y-12 sm:grid-cols-3 lg:grid-cols-4">
-              {team.map((name, i) => (
+              {team.map(({ name, role, photo }, i) => (
                 <li key={name} data-reveal className="group">
-                  <div
-                    className={`font-display flex aspect-square w-full items-center justify-center rounded-[1.75rem] text-[clamp(2.5rem,7vw,4.5rem)] transition-[border-radius,transform] duration-700 ease-out-expo group-hover:-translate-y-1 group-hover:rounded-[50%] ${monogramTones[i % monogramTones.length]}`}
-                    aria-hidden="true"
-                  >
-                    {initials(name)}
-                  </div>
+                  {photo ? (
+                    <div className="relative aspect-square w-full overflow-hidden rounded-[1.75rem] transition-[border-radius,transform] duration-700 ease-out-expo group-hover:-translate-y-1 group-hover:rounded-[50%]">
+                      <Image
+                        src={photo}
+                        alt={`Portrait of ${name}`}
+                        fill
+                        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
+                        className="object-cover"
+                      />
+                    </div>
+                  ) : (
+                    <div
+                      className={`font-display flex aspect-square w-full items-center justify-center rounded-[1.75rem] text-[clamp(2.5rem,7vw,4.5rem)] transition-[border-radius,transform] duration-700 ease-out-expo group-hover:-translate-y-1 group-hover:rounded-[50%] ${monogramTones[i % monogramTones.length]}`}
+                      aria-hidden="true"
+                    >
+                      {initials(name)}
+                    </div>
+                  )}
                   <p className="font-display mt-4 text-xl leading-tight md:text-2xl">{name}</p>
+                  {role && <p className="mt-1 text-sm text-ink-soft">{role}</p>}
                 </li>
               ))}
             </ul>
@@ -616,9 +629,9 @@ export function Contact() {
                 <MapPinIcon className="h-6 w-6 text-leaf-deep" />
                 <h3 className="mt-6 text-sm text-ink-soft">Head office</h3>
                 <p className="font-display mt-2 text-2xl leading-snug">
-                  Mpendae, Zanzibar
+                  Bububu, Kibweni
                   <br />
-                  Tanzania
+                  Zanzibar, Tanzania
                 </p>
               </div>
               <div data-reveal className="border-b border-line py-10 md:border-b-0 md:border-r md:px-10">
@@ -663,9 +676,9 @@ export function Footer() {
                 <span className="font-display text-2xl">ZOAFO</span>
               </div>
               <p className="mt-6 max-w-md text-sm leading-relaxed text-sky-soft/70">
-                Zan Ocean and Agro Forest Organization — a non-profit, non-governmental organization registered
-                under the Societies Act No. 6 of 1995, working for the conservation of marine and terrestrial
-                resources in Zanzibar, Tanzania.
+                Zan Ocean and Agro Forest Organization — a non-profit, non-governmental environmental management
+                institution registered under the Societies Act No. 6 of 1995, working for the conservation and
+                management of the environment in Zanzibar, Tanzania.
               </p>
             </div>
 
