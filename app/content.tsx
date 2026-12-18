@@ -287,6 +287,7 @@ export const leadershipGroups: LeadershipGroup[] = [
       {
         name: "Abdulaziz Alawy Mussa",
         role: "Co-Founder",
+        photo: "/images/team/abdulaziz.png",
         bio: "Abdulaziz Alawy Mussa is a Tanzanian marine scientist with experience in marine conservation and fisheries management. He previously served as Marine Programme Coordinator at WCS Tanzania and as a Conservation and Fisheries Officer within Zanzibar’s Ministry of Blue Economy and Fisheries. He holds a Master’s degree in Marine Science and a Bachelor’s degree in Aquatic Conservation from the University of Dar es Salaam, and is pursuing a PhD in Applied Science at Saint Mary’s University in Canada, focusing on environmental stewardship in Zanzibar’s small-scale fisheries.",
       },
     ],
