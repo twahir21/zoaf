@@ -25,7 +25,7 @@ export default function PlanPage() {
         />
         <Goals />
         <PlanDelivery />
-        <NextPage href="/team" label="Next" title="Meet our team" />
+        <NextPage href="/team" label="Next" title="Meet our leadership" />
       </main>
     </ScrollMotion>
   );

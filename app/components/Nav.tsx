@@ -10,7 +10,7 @@ const links = [
   { label: "About", href: "/about" },
   { label: "Programs", href: "/#programs" },
   { label: "Plan", href: "/plan" },
-  { label: "Team", href: "/team" },
+  { label: "Leadership", href: "/team" },
   { label: "Contact", href: "/#contact" },
 ];
 

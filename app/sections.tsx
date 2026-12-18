@@ -16,6 +16,9 @@ import {
   siteLinks,
   implementation,
   initials,
+  leadershipCommitment,
+  leadershipGroups,
+  leadershipIntro,
   monogramTones,
   objectives,
   orbit,
@@ -23,7 +26,6 @@ import {
   programLinks,
   programs,
   risks,
-  team,
   values,
 } from "./content";
 
@@ -538,35 +540,96 @@ export function Values() {
 export function Team() {
   return (
     <>
-        {/* ═══════════ TEAM ═══════════ */}
-        <section id="team" className="bg-paper py-20 md:py-28">
-          <div className="mx-auto max-w-7xl px-5 sm:px-8">
-            <ul className="grid grid-cols-2 gap-x-6 gap-y-12 sm:grid-cols-3 lg:grid-cols-4">
-              {team.map(({ name, role, photo }, i) => (
-                <li key={name} data-reveal className="group">
-                  {photo ? (
-                    <div className="relative aspect-square w-full overflow-hidden rounded-[1.75rem] transition-[border-radius,transform] duration-700 ease-out-expo group-hover:-translate-y-1 group-hover:rounded-[50%]">
-                      <Image
-                        src={photo}
-                        alt={`Portrait of ${name}`}
-                        fill
-                        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-                        className="object-cover"
-                      />
-                    </div>
-                  ) : (
-                    <div
-                      className={`font-display flex aspect-square w-full items-center justify-center rounded-[1.75rem] text-[clamp(2.5rem,7vw,4.5rem)] transition-[border-radius,transform] duration-700 ease-out-expo group-hover:-translate-y-1 group-hover:rounded-[50%] ${monogramTones[i % monogramTones.length]}`}
-                      aria-hidden="true"
-                    >
-                      {initials(name)}
-                    </div>
-                  )}
-                  <p className="font-display mt-4 text-xl leading-tight md:text-2xl">{name}</p>
-                  {role && <p className="mt-1 text-sm text-ink-soft">{role}</p>}
-                </li>
+        {/* ═══════════ LEADERSHIP OVERVIEW ═══════════ */}
+        <section className="bg-paper pt-16 md:pt-24">
+          <div className="mx-auto max-w-7xl border-b border-line px-5 pb-16 sm:px-8 md:pb-20">
+            <p data-reveal className="max-w-4xl text-xl leading-relaxed text-ink md:text-2xl">
+              {leadershipIntro}
+            </p>
+            <nav data-reveal aria-label="Leadership sections" className="mt-8 flex flex-wrap gap-3">
+              {leadershipGroups.map((group) => (
+                <a
+                  key={group.id}
+                  href={`#${group.id}`}
+                  className="rounded-full border border-line bg-paper-2/70 px-4 py-2 text-sm font-medium text-ink transition-colors hover:border-ocean hover:bg-ocean hover:text-white"
+                >
+                  {group.title}
+                </a>
               ))}
-            </ul>
+            </nav>
+          </div>
+        </section>
+
+        {/* ═══════════ LEADERSHIP GROUPS ═══════════ */}
+        {leadershipGroups.map((group, groupIdx) => (
+          <section
+            key={group.id}
+            id={group.id}
+            className={`py-20 md:py-28 ${groupIdx % 2 === 0 ? "bg-paper" : "bg-paper-2"}`}
+          >
+            <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.72fr_1.28fr] lg:gap-20">
+              <div className="lg:sticky lg:top-28 lg:self-start">
+                <h2 data-heading className="font-display text-balance text-3xl leading-[1.08] md:text-5xl">
+                  {group.title}
+                </h2>
+                {group.description && (
+                  <p data-reveal className="mt-5 max-w-sm text-lg leading-relaxed text-ink-soft">
+                    {group.description}
+                  </p>
+                )}
+              </div>
+
+              <ul className="border-t border-line">
+                {group.members.map(({ name, role, bio, photo }, memberIdx) => {
+                  const tone = monogramTones[(groupIdx * 3 + memberIdx) % monogramTones.length];
+                  return (
+                    <li key={name} data-reveal className="group border-b border-line py-10 md:py-12">
+                      <div className="grid gap-6 sm:grid-cols-[7.5rem_1fr] sm:gap-8">
+                        {photo ? (
+                          <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-[1.5rem] transition-[border-radius,transform] duration-700 ease-out-expo group-hover:-translate-y-1 group-hover:rounded-[50%] sm:h-[7.5rem] sm:w-[7.5rem]">
+                            <Image
+                              src={photo}
+                              alt={`Portrait of ${name}`}
+                              fill
+                              sizes="7.5rem"
+                              className="object-cover"
+                            />
+                          </div>
+                        ) : (
+                          <div
+                            className={`font-display flex h-24 w-24 shrink-0 items-center justify-center rounded-[1.5rem] text-3xl transition-[border-radius,transform] duration-700 ease-out-expo group-hover:-translate-y-1 group-hover:rounded-[50%] sm:h-[7.5rem] sm:w-[7.5rem] sm:text-4xl ${tone}`}
+                            aria-hidden="true"
+                          >
+                            {initials(name)}
+                          </div>
+                        )}
+
+                        <div>
+                          <h3 className="font-display text-2xl leading-tight text-ink md:text-3xl">{name}</h3>
+                          <p className="mt-1.5 text-sm font-medium text-ocean">{role}</p>
+                          <p className="mt-4 max-w-2xl leading-relaxed text-ink-soft">{bio}</p>
+                        </div>
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          </section>
+        ))}
+
+        {/* ═══════════ OUR COMMITMENT ═══════════ */}
+        <section id="commitment" className="grain relative bg-ocean-deep py-24 text-white md:py-32">
+          <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
+            <h2 data-heading className="font-display text-balance text-3xl leading-[1.08] text-sky-soft md:text-5xl">
+              Our commitment
+            </h2>
+            <p
+              data-statement
+              className="font-display mt-8 max-w-5xl text-[clamp(1.35rem,2.4vw,2.1rem)] leading-[1.32] text-white"
+            >
+              {leadershipCommitment}
+            </p>
           </div>
         </section>
     </>
