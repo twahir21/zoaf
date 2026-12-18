@@ -4,11 +4,15 @@ import Magnetic from "./components/Magnetic";
 import {
   ArrowRightIcon,
   ArrowUpIcon,
+  EyeIcon,
   GlobeIcon,
+  HandshakeIcon,
   MailIcon,
   MapPinIcon,
   PhoneIcon,
+  RecycleIcon,
   TargetIcon,
+  UsersIcon,
 } from "./components/icons";
 import {
   explore,
@@ -16,6 +20,7 @@ import {
   siteLinks,
   implementation,
   initials,
+  islandPlasScope,
   leadershipCommitment,
   leadershipGroups,
   leadershipIntro,
@@ -23,10 +28,14 @@ import {
   objectives,
   orbit,
   phases,
+  plasticValueChain,
   programLinks,
   programs,
+  resultsUpdates,
   risks,
   values,
+  wssPartners,
+  wssTrackingMetrics,
 } from "./content";
 
 export function Hero() {
@@ -53,38 +62,37 @@ export function Hero() {
             <div className="max-w-2xl">
               <h1
                 data-hero-title
-                className="font-display text-balance text-[clamp(3rem,7.4vw,6rem)] font-normal leading-[0.98]"
+                className="font-display text-balance text-[clamp(2.75rem,6.6vw,5.4rem)] font-normal leading-[0.98]"
               >
-                Protecting Zanzibar&apos;s{" "}
-                <em className="text-[#5fdc8a]">environment</em>
+                Cleaner communities, <em className="text-[#5fdc8a]">less plastic</em> reaching Zanzibar&apos;s ocean
               </h1>
 
-              <p data-intro className="mt-8 max-w-[34rem] text-lg leading-relaxed text-sky-soft/90 md:text-xl">
-                Zan Ocean and Agro Forest Organization (ZOAFO) is an environmental management institution. We
-                work with communities to conserve land, sea, and forest resources, restore mangroves, and promote
-                sustainable development across Zanzibar and Pemba.
+              <p data-intro className="mt-8 max-w-[36rem] text-lg leading-relaxed text-sky-soft/90 md:text-xl">
+                Zan Ocean and Agro Forest Organization (ZOAFO) is a Zanzibar-based organization helping communities
+                and local partners turn plastic-waste plans into practical, measurable action—connecting Waste
+                Segregation at Source (WSS) and IslandPlas with our ongoing ocean, mangrove, and agroforestry work.
               </p>
 
               <div data-intro className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
                 <Magnetic
-                  href="#programs"
+                  href="#work"
                   className="group inline-flex items-center gap-3 rounded-full bg-white py-4 pl-7 pr-5 text-base font-medium text-ocean-deep shadow-[0_14px_34px_-12px_rgb(0_0_0/0.5)] transition-colors hover:bg-sky-soft"
                 >
-                  Our programs
+                  Our work
                   <span className="flex h-8 w-8 items-center justify-center rounded-full bg-ocean text-white transition-transform duration-500 ease-out-expo group-hover:translate-x-1">
                     <ArrowRightIcon className="h-4 w-4" />
                   </span>
                 </Magnetic>
-                <a href="#about" className="link-underline text-base font-medium text-white">
-                  Who we are
+                <a href="#contact" className="link-underline text-base font-medium text-white">
+                  Partner with us
                 </a>
               </div>
 
               <dl data-intro className="mt-14 flex flex-wrap gap-x-10 gap-y-4 border-t border-white/20 pt-6 text-sm">
                 {[
-                  ["Since", "2020"],
+                  ["Established", "2020"],
                   ["Based in", "Bububu, Kibweni, Zanzibar"],
-                  ["Strategic plan", "2025–2030"],
+                  ["Registration", "Societies Act No. 6 of 1995"],
                 ].map(([k, v]) => (
                   <div key={k}>
                     <dt className="text-sky-soft/70">{k}</dt>
@@ -686,21 +694,33 @@ export function Cta() {
 export function Contact() {
   return (
     <>
-        {/* ═══════════ CONTACT ═══════════ */}
+        {/* ═══════════ CONTACT & CREDIBILITY ═══════════ */}
         <section id="contact" className="bg-paper py-24 md:py-36">
           <div className="mx-auto max-w-7xl px-5 sm:px-8">
             <div className="grid gap-6 md:grid-cols-2 md:items-end">
               <h2 data-heading className="font-display text-4xl leading-[1.05] md:text-6xl">
-                Contact us
+                Partner &amp; contact
               </h2>
               <p data-reveal className="max-w-md text-lg leading-relaxed text-ink-soft md:justify-self-end">
-                Interested in our work? Want to volunteer, donate, or partner with us? We&apos;d love to hear from
-                you.
+                Institutional partners, community groups, and volunteers—reach the right ZOAFO team directly.
               </p>
             </div>
 
-            <div className="mt-16 grid border-t border-ink md:grid-cols-3">
-              <div data-reveal className="border-b border-line py-10 md:border-b-0 md:border-r md:pr-10">
+            <div className="mt-16 grid border-t border-ink md:grid-cols-2 lg:grid-cols-4">
+              <div data-reveal className="border-b border-line py-10 lg:border-b-0 lg:border-r lg:pr-8">
+                <EyeIcon className="h-6 w-6 text-ocean-deep" />
+                <h3 className="mt-6 text-sm text-ink-soft">Governance &amp; registration</h3>
+                <p className="font-display mt-2 text-2xl leading-snug">
+                  Societies Act No. 6 of 1995
+                </p>
+                <p className="mt-3 text-sm leading-relaxed text-ink-soft">
+                  Established 2020.{" "}
+                  <Link href="/team" className="link-underline font-medium text-ocean hover:text-ocean-deep">
+                    View Governing Board &amp; Leadership
+                  </Link>
+                </p>
+              </div>
+              <div data-reveal className="border-b border-line py-10 md:border-r md:pr-8 lg:border-b-0 lg:px-8">
                 <MapPinIcon className="h-6 w-6 text-leaf-deep" />
                 <h3 className="mt-6 text-sm text-ink-soft">Head office</h3>
                 <p className="font-display mt-2 text-2xl leading-snug">
@@ -708,19 +728,23 @@ export function Contact() {
                   <br />
                   Zanzibar, Tanzania
                 </p>
+                <p className="mt-3 text-sm text-ink-soft">Serving Unguja &amp; Pemba</p>
               </div>
-              <div data-reveal className="border-b border-line py-10 md:border-b-0 md:border-r md:px-10">
+              <div data-reveal className="border-b border-line py-10 md:pl-8 lg:border-b-0 lg:border-r lg:px-8">
                 <MailIcon className="h-6 w-6 text-ocean" />
-                <h3 className="mt-6 text-sm text-ink-soft">Email</h3>
-                <p className="font-display mt-2 text-2xl leading-snug">
+                <h3 className="mt-6 text-sm text-ink-soft">Direct routing</h3>
+                <p className="mt-3 text-xs uppercase tracking-wide text-ink-soft">Partners &amp; programs</p>
+                <p className="font-display mt-1 text-xl leading-snug">
                   <a href="mailto:info@zoafo.org" className="link-underline hover:text-ocean">info@zoafo.org</a>
-                  <br />
+                </p>
+                <p className="mt-4 text-xs uppercase tracking-wide text-ink-soft">Volunteers &amp; membership</p>
+                <p className="font-display mt-1 text-xl leading-snug">
                   <a href="mailto:membership@zoafo.org" className="link-underline break-all hover:text-ocean">
                     membership@zoafo.org
                   </a>
                 </p>
               </div>
-              <div data-reveal className="py-10 md:pl-10">
+              <div data-reveal className="py-10 lg:pl-8">
                 <PhoneIcon className="h-6 w-6 text-sky" />
                 <h3 className="mt-6 text-sm text-ink-soft">Phone</h3>
                 <p className="font-display tabular mt-2 text-2xl leading-snug">
@@ -752,8 +776,8 @@ export function Footer() {
               </div>
               <p className="mt-6 max-w-md text-sm leading-relaxed text-sky-soft/70">
                 Zan Ocean and Agro Forest Organization — a non-profit, non-governmental environmental management
-                institution registered under the Societies Act No. 6 of 1995, working for the conservation and
-                management of the environment in Zanzibar, Tanzania.
+                institution registered under the Societies Act No. 6 of 1995, working for practical plastic-waste
+                action, conservation, and community resilience in Zanzibar, Tanzania.
               </p>
             </div>
 
@@ -771,12 +795,12 @@ export function Footer() {
             </div>
 
             <div>
-              <h4 className="text-sm text-sky-soft/60">Programs</h4>
+              <h4 className="text-sm text-sky-soft/60">Programs &amp; initiatives</h4>
               <ul className="mt-4 space-y-2.5">
-                {programLinks.map((prog) => (
-                  <li key={prog}>
-                    <Link href="/#programs" className="text-sky-soft/90 transition-colors hover:text-leaf">
-                      {prog}
+                {programLinks.map(({ label, href }) => (
+                  <li key={label}>
+                    <Link href={href} className="text-sky-soft/90 transition-colors hover:text-leaf">
+                      {label}
                     </Link>
                   </li>
                 ))}
@@ -793,7 +817,7 @@ export function Footer() {
 
           <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 py-8 md:flex-row">
             <p className="text-sm text-sky-soft/60">
-              © 2025 ZOAFO — Zan Ocean and Agro Forest Organization. All rights reserved. Photography via Unsplash.
+              © 2026 ZOAFO — Zan Ocean and Agro Forest Organization. All rights reserved.
             </p>
             <Magnetic
               href="#top"
@@ -813,7 +837,7 @@ export function Footer() {
 /** Home-page doorway to the dedicated pages, keeps the home scroll short. */
 export function Explore() {
   return (
-    <section className="bg-paper py-20 md:py-28">
+    <section className="bg-paper-2 py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <h2 data-heading className="font-display text-balance text-4xl leading-[1.05] md:text-6xl">
           Get to know ZOAFO
@@ -823,7 +847,7 @@ export function Explore() {
             <li key={href} data-reveal>
               <Link
                 href={href}
-                className="group grid grid-cols-[4.5rem_1fr_auto] items-center gap-5 border-b border-line py-6 transition-colors hover:bg-paper-2/60 md:grid-cols-[8rem_1fr_1.2fr_auto] md:gap-10 md:py-8"
+                className="group grid grid-cols-[4.5rem_1fr_auto] items-center gap-5 border-b border-line py-6 transition-colors hover:bg-paper/60 md:grid-cols-[8rem_1fr_1.2fr_auto] md:gap-10 md:py-8"
               >
                 <span className="relative aspect-square overflow-hidden rounded-2xl md:aspect-[4/3]">
                   <Image
@@ -862,5 +886,350 @@ export function NextPage({ href, label, title }: { href: string; label: string; 
         </span>
       </Link>
     </section>
+  );
+}
+
+function ValueChainList() {
+  return (
+    <ol className="mt-12 grid gap-px overflow-hidden rounded-[1.75rem] bg-line md:grid-cols-5">
+      {plasticValueChain.map(({ step, title, owner, desc }) => (
+        <li key={step} data-reveal className="flex flex-col justify-between bg-paper p-6 md:p-7">
+          <div>
+            <div className="flex items-center justify-between gap-2">
+              <span className="tabular font-display text-2xl text-ocean">{step}</span>
+              <span className="rounded-full bg-paper-2 px-2.5 py-1 text-xs font-medium text-ink-soft">
+                {owner}
+              </span>
+            </div>
+            <h3 className="font-display mt-6 text-2xl leading-tight">{title}</h3>
+          </div>
+          <p className="mt-4 text-sm leading-relaxed text-ink-soft">{desc}</p>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+export function PlasticAction() {
+  return (
+    <>
+        {/* ═══════════ PLASTIC ACTION & ALIGNED STORY ═══════════ */}
+        <section id="work" className="bg-paper-2 py-24 md:py-36">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8">
+            <div className="grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
+              <div>
+                <h2 data-heading className="font-display text-balance text-4xl leading-[1.05] md:text-6xl">
+                  From waste plans to practical action
+                </h2>
+                <p data-reveal className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">
+                  ZOAFO works with communities, local authorities, and recovery partners to improve waste
+                  separation, support local waste actors, and strengthen practical pathways for plastic recovery—connecting
+                  our Waste Segregation at Source (WSS) pilot with the broader IslandPlas program while continuing
+                  our ocean, mangrove, and agroforestry work.
+                </p>
+              </div>
+              <div data-reveal className="flex flex-wrap gap-3 lg:justify-end">
+                <Link
+                  href="/wss"
+                  className="inline-flex items-center gap-2 rounded-full bg-ocean px-6 py-3.5 text-sm font-medium text-white transition-colors hover:bg-ocean-deep"
+                >
+                  WSS pilot details
+                  <ArrowRightIcon className="h-4 w-4" />
+                </Link>
+                <Link
+                  href="/islandplas"
+                  className="inline-flex items-center gap-2 rounded-full border border-ink/20 bg-paper px-6 py-3.5 text-sm font-medium text-ink transition-colors hover:border-ink"
+                >
+                  IslandPlas context
+                </Link>
+              </div>
+            </div>
+
+            <ValueChainList />
+          </div>
+        </section>
+    </>
+  );
+}
+
+export function PartnershipsAndResults() {
+  return (
+    <>
+        {/* ═══════════ PARTNERSHIPS & ACCOUNTABLE RESULTS ═══════════ */}
+        <section className="bg-paper py-24 md:py-36">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8">
+            <div className="grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
+              <div>
+                <div className="flex items-center gap-3 text-leaf-deep">
+                  <HandshakeIcon className="h-6 w-6" />
+                  <span className="text-sm font-medium">Partnerships &amp; community</span>
+                </div>
+                <h2 data-heading className="font-display mt-4 text-balance text-4xl leading-[1.05] md:text-5xl">
+                  Built on local actors &amp; clear roles
+                </h2>
+                <p data-reveal className="mt-6 text-lg leading-relaxed text-ink-soft">
+                  Plastic recovery only works when communities, waste workers, government institutions, and recyclers
+                  operate as one chain. ZOAFO leads community separation and local outreach, while working alongside
+                  IUCN, ZEMA, local authorities, YOVIO, UTS, and Arena Recycling Industry.
+                </p>
+                <p data-reveal className="mt-4 leading-relaxed text-ink-soft">
+                  Across Zanzibar, IslandPlas also supports waste-worker inclusion and livelihoods—including the
+                  October 2026 launch of a Zanzibar waste-picker platform convened by IUCN with ZEMA, ZNCC, and local
+                  authorities. We report ZOAFO&apos;s community activities separately from partner and program-wide
+                  milestones.
+                </p>
+                <div data-reveal className="mt-8 flex flex-wrap gap-4">
+                  <Link href="/wss" className="link-underline font-medium text-ocean hover:text-ocean-deep">
+                    See WSS partner roles
+                  </Link>
+                  <Link href="/islandplas" className="link-underline font-medium text-ocean hover:text-ocean-deep">
+                    Read IslandPlas context
+                  </Link>
+                </div>
+              </div>
+
+              <div>
+                <div className="flex items-center justify-between gap-4 border-b-2 border-ink pb-4">
+                  <h3 data-heading className="font-display text-2xl md:text-3xl">
+                    Dated updates &amp; accountability
+                  </h3>
+                  <span className="text-xs font-medium uppercase tracking-wide text-ink-soft">
+                    Attributed evidence
+                  </span>
+                </div>
+                <ul>
+                  {resultsUpdates.map(({ date, category, attribution, title, detail }) => (
+                    <li key={title} data-reveal className="border-b border-line py-7">
+                      <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
+                        <span className="tabular rounded-full bg-ocean text-white px-3 py-1">{date}</span>
+                        <span className="rounded-full bg-paper-2 px-3 py-1 text-ink">{attribution}</span>
+                        <span className="text-ink-soft">{category}</span>
+                      </div>
+                      <h4 className="font-display mt-3 text-xl leading-snug md:text-2xl">{title}</h4>
+                      <p className="mt-2 leading-relaxed text-ink-soft">{detail}</p>
+                    </li>
+                  ))}
+                </ul>
+                <p data-reveal className="mt-6 text-sm leading-relaxed text-ink-soft">
+                  Note: ZOAFO does not publish ocean-plastic reduction figures or recovered tonnage totals until
+                  measured, attributable pilot data is verified with partners.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+    </>
+  );
+}
+
+export function WssOverview() {
+  return (
+    <>
+        {/* ═══════════ WSS PLAIN-LANGUAGE EXPLAINER ═══════════ */}
+        <section className="bg-paper py-20 md:py-28">
+          <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+            <div className="lg:sticky lg:top-28 lg:self-start">
+              <RecycleIcon className="h-7 w-7 text-leaf-deep" />
+              <h2 data-heading className="font-display mt-4 text-balance text-3xl leading-[1.08] md:text-5xl">
+                What Waste Segregation at Source means
+              </h2>
+            </div>
+            <div data-reveal className="space-y-6 text-lg leading-relaxed text-ink-soft">
+              <p className="text-ink">
+                When organic waste, plastics, and general refuse are mixed in the same bin, recoverable plastics
+                quickly become contaminated, harder for collectors to sort, and far more likely to end up in drains,
+                mangroves, or coastal waters.
+              </p>
+              <p>
+                Waste Segregation at Source (WSS) starts before collection: households, schools, and local partners
+                keep clean, dry plastics separate from food and organic waste so materials retain value and can move
+                efficiently through collection, sorting, and recycling.
+              </p>
+              <p>
+                Within the WSS pilot, <strong className="font-medium text-ink">ZOAFO leads community separation
+                awareness and local mobilization</strong>, while collaborating with institutional, operational, and
+                recycling partners across the rest of the chain.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* ═══════════ WSS FLOW ═══════════ */}
+        <section className="bg-paper-2 py-20 md:py-28">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8">
+            <h2 data-heading className="font-display text-balance text-3xl leading-[1.08] md:text-5xl">
+              How the pilot connects each step
+            </h2>
+            <p data-reveal className="mt-4 max-w-2xl text-lg leading-relaxed text-ink-soft">
+              Every stage below distinguishes what ZOAFO leads directly from what pilot partners handle together.
+            </p>
+            <ValueChainList />
+          </div>
+        </section>
+
+        {/* ═══════════ WSS PARTNERS ═══════════ */}
+        <section className="bg-paper py-20 md:py-28">
+          <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
+            <div className="lg:sticky lg:top-28 lg:self-start">
+              <UsersIcon className="h-7 w-7 text-ocean" />
+              <h2 data-heading className="font-display mt-4 text-balance text-3xl leading-[1.08] md:text-5xl">
+                Participating partners &amp; roles
+              </h2>
+              <p data-reveal className="mt-5 max-w-sm text-lg leading-relaxed text-ink-soft">
+                The WSS pilot is a shared partnership. Specific pilot sites and participant counts are tracked with
+                partners and published once validated.
+              </p>
+            </div>
+
+            <ul className="border-t border-line">
+              {wssPartners.map(({ name, role, desc }) => (
+                <li key={name} data-reveal className="border-b border-line py-8">
+                  <p className="text-sm font-medium text-ocean">{role}</p>
+                  <h3 className="font-display mt-1 text-2xl leading-tight md:text-3xl">{name}</h3>
+                  <p className="mt-3 max-w-2xl leading-relaxed text-ink-soft">{desc}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* ═══════════ WSS TRACKING & OUTCOMES ═══════════ */}
+        <section className="grain relative bg-ocean-deep py-24 text-white md:py-32">
+          <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
+            <div className="grid gap-8 md:grid-cols-2 md:items-end">
+              <h2 data-heading className="font-display text-balance text-3xl leading-[1.08] text-sky-soft md:text-5xl">
+                What we track as the pilot progresses
+              </h2>
+              <p data-reveal className="text-lg leading-relaxed text-sky-soft/85">
+                Measured figures are added only after joint verification—never estimated in advance.
+              </p>
+            </div>
+
+            <ul className="mt-14 grid gap-6 md:grid-cols-3">
+              {wssTrackingMetrics.map(({ label, scope, status }) => (
+                <li key={label} data-reveal className="rounded-[1.5rem] border border-white/15 bg-white/5 p-7">
+                  <span className="inline-block rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-sky-soft">
+                    {scope}
+                  </span>
+                  <h3 className="font-display mt-5 text-2xl leading-snug text-white">{label}</h3>
+                  <p className="mt-4 text-sm leading-relaxed text-sky-soft/80">{status}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+    </>
+  );
+}
+
+export function IslandPlasOverview() {
+  return (
+    <>
+        {/* ═══════════ ISLANDPLAS CONTEXT ═══════════ */}
+        <section className="bg-paper py-20 md:py-28">
+          <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+            <div className="lg:sticky lg:top-28 lg:self-start">
+              <GlobeIcon className="h-7 w-7 text-ocean" />
+              <h2 data-heading className="font-display mt-4 text-balance text-3xl leading-[1.08] md:text-5xl">
+                The wider seven-island effort
+              </h2>
+            </div>
+            <div data-reveal className="space-y-6 text-lg leading-relaxed text-ink-soft">
+              <p className="text-ink">
+                <strong className="font-medium">IslandPlas</strong> is a regional circular-plastics initiative
+                implemented by the International Union for Conservation of Nature (IUCN) with support from The
+                Coca-Cola Foundation across seven African island states and ecosystems, including Zanzibar.
+              </p>
+              <p>
+                Its goal is to curb plastic leakage into island and marine environments by building practical
+                collection networks (such as PlastiNetwork), supporting downstream recycling pathways, and improving
+                working conditions, recognition, and livelihoods for informal waste actors.
+              </p>
+              <div className="pt-2">
+                <p className="text-sm font-medium text-ink">Participating island ecosystems</p>
+                <ul className="mt-3 flex flex-wrap gap-2">
+                  {islandPlasScope.islands.map((island) => (
+                    <li
+                      key={island}
+                      className={`rounded-full px-3.5 py-1.5 text-sm font-medium ${
+                        island === "Zanzibar"
+                          ? "bg-ocean text-white"
+                          : "border border-line bg-paper-2 text-ink"
+                      }`}
+                    >
+                      {island}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ═══════════ SEPARATING PROGRAM-WIDE VS ZOAFO WORK ═══════════ */}
+        <section className="bg-paper-2 py-20 md:py-28">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8">
+            <div className="max-w-3xl">
+              <h2 data-heading className="font-display text-balance text-3xl leading-[1.08] md:text-5xl">
+                Program-wide goals vs. ZOAFO&apos;s role
+              </h2>
+              <p data-reveal className="mt-5 text-lg leading-relaxed text-ink-soft">
+                ZOAFO contributes to IslandPlas&apos;s goals on the ground in Zanzibar without claiming regional
+                targets or partner-led achievements as our own.
+              </p>
+            </div>
+
+            <div className="mt-14 grid gap-8 md:grid-cols-2">
+              <div data-reveal className="rounded-[1.75rem] bg-paper p-8 md:p-10">
+                <span className="inline-block rounded-full bg-sky-soft px-3 py-1 text-xs font-medium text-ocean-deep">
+                  Regional program context (IUCN &amp; partners)
+                </span>
+                <h3 className="font-display mt-5 text-2xl md:text-3xl">What IslandPlas leads</h3>
+                <ul className="mt-6 space-y-4 leading-relaxed text-ink-soft">
+                  {islandPlasScope.programWide.map((item) => (
+                    <li key={item} className="flex gap-3">
+                      <span className="mt-[0.6em] h-1.5 w-1.5 shrink-0 rounded-full bg-ocean" aria-hidden="true" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div data-reveal className="rounded-[1.75rem] bg-paper p-8 md:p-10">
+                <span className="inline-block rounded-full bg-leaf-soft px-3 py-1 text-xs font-medium text-leaf-deep">
+                  Local execution (ZOAFO)
+                </span>
+                <h3 className="font-display mt-5 text-2xl md:text-3xl">What ZOAFO contributes</h3>
+                <ul className="mt-6 space-y-4 leading-relaxed text-ink-soft">
+                  {islandPlasScope.zoafoContribution.map((item) => (
+                    <li key={item} className="flex gap-3">
+                      <span className="mt-[0.6em] h-1.5 w-1.5 shrink-0 rounded-full bg-leaf" aria-hidden="true" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ═══════════ INCLUSIVE WASTE SYSTEMS ═══════════ */}
+        <section className="grain relative bg-ocean-deep py-24 text-white md:py-32">
+          <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
+            <h2 data-heading className="font-display text-balance text-3xl leading-[1.08] text-sky-soft md:text-5xl">
+              People at the centre of recovery
+            </h2>
+            <p
+              data-statement
+              className="font-display mt-8 max-w-5xl text-[clamp(1.35rem,2.4vw,2.1rem)] leading-[1.32] text-white"
+            >
+              In October 2026, waste pickers, itinerant buyers, and aggregation operators from Unguja and Pemba
+              launched their own representative platform through an IUCN-convened IslandPlas workshop with ZEMA,
+              ZNCC, and local authorities. ZOAFO&apos;s community separation work supports that same shift toward
+              safer, fairer, and more accountable waste systems across Zanzibar.
+            </p>
+          </div>
+        </section>
+    </>
   );
 }

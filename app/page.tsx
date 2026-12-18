@@ -1,5 +1,15 @@
 import ScrollMotion from "./components/ScrollMotion";
-import { About, Contact, Cta, Explore, Hero, PembaBand, Programs } from "./sections";
+import {
+  About,
+  Contact,
+  Cta,
+  Explore,
+  Hero,
+  PartnershipsAndResults,
+  PembaBand,
+  PlasticAction,
+  Programs,
+} from "./sections";
 
 export default function Home() {
   return (
@@ -7,8 +17,10 @@ export default function Home() {
       <main>
         <Hero />
         <About />
+        <PlasticAction />
         <PembaBand />
         <Programs />
+        <PartnershipsAndResults />
         <Explore />
         <Cta />
         <Contact />

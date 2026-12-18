@@ -8,7 +8,8 @@ import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/
 
 const links = [
   { label: "About", href: "/about" },
-  { label: "Programs", href: "/#programs" },
+  { label: "WSS", href: "/wss" },
+  { label: "IslandPlas", href: "/islandplas" },
   { label: "Plan", href: "/plan" },
   { label: "Leadership", href: "/team" },
   { label: "Contact", href: "/#contact" },

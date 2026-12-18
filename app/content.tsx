@@ -341,25 +341,165 @@ export const values = [
   { title: "Passion & Commitment", desc: "Dedicated team and stakeholders", icon: HeartIcon },
 ];
 
-export const programLinks = [
-  "Mangrove Restoration",
-  "Species Awareness",
-  "Community Awareness",
-  "Partnerships & Fundraising",
-  "Organizational Development",
+export const plasticValueChain = [
+  {
+    step: "01",
+    title: "Community separation",
+    owner: "ZOAFO-led",
+    desc: "Equipping households, schools, and local groups with practical guidance to separate plastics and recyclables from organic waste at source.",
+  },
+  {
+    step: "02",
+    title: "Collection & sorting",
+    owner: "Shared with partners",
+    desc: "Coordinating with local waste actors, community collectors, YOVIO, UTS, and local authorities so separated plastics move reliably to sorting points.",
+  },
+  {
+    step: "03",
+    title: "Recovery partners",
+    owner: "Partner-led",
+    desc: "Channeling sorted plastics to downstream processors such as Arena Recycling Industry, which turns plastic waste into durable eco-building materials.",
+  },
+  {
+    step: "04",
+    title: "Less plastic leakage",
+    owner: "Shared outcome",
+    desc: "Keeping recoverable plastics out of drains, shorelines, mangroves, and coastal waters—monitored before any reduction figures are claimed.",
+  },
+  {
+    step: "05",
+    title: "Local participation & livelihoods",
+    owner: "Shared with IslandPlas",
+    desc: "Aligning community action with stronger recognition, safer participation, and fairer livelihoods for waste workers across Zanzibar.",
+  },
 ];
 
+export const wssPartners = [
+  {
+    name: "ZOAFO (Zan Ocean and Agro Forest Organization)",
+    role: "Community separation & outreach",
+    desc: "Leads grassroots awareness, community mobilization, and household and youth engagement on waste segregation at source.",
+  },
+  {
+    name: "IUCN",
+    role: "Regional program & technical coordination",
+    desc: "Convenes and supports technical alignment across Zanzibar's plastic-recovery work under the IslandPlas framework.",
+  },
+  {
+    name: "ZEMA & Local Authorities",
+    role: "Environmental oversight & municipal alignment",
+    desc: "Provide regulatory guidance, environmental governance, and coordination with district and municipal waste systems.",
+  },
+  {
+    name: "YOVIO & UTS",
+    role: "Local pilot implementation partners",
+    desc: "Collaborate on field operations, community coordination, and youth and local stakeholder participation.",
+  },
+  {
+    name: "Arena Recycling Industry",
+    role: "Plastic recovery & recycling partner",
+    desc: "Processes recovered plastic waste into durable, eco-friendly construction materials such as eco-bricks and paving tiles.",
+  },
+];
+
+export const wssTrackingMetrics = [
+  {
+    label: "Participating households, schools & hospitality sites",
+    scope: "Pilot metric",
+    status: "Tracked with pilot partners — figures published once verified",
+  },
+  {
+    label: "Separated & sorted plastic collected",
+    scope: "Pilot metric",
+    status: "Measured by stream at collection and sorting points",
+  },
+  {
+    label: "Material transferred to recovery partners",
+    scope: "Recovery outcome",
+    status: "Attributed only after confirmed handoff and processing",
+  },
+];
+
+export const islandPlasScope = {
+  islands: [
+    "Cabo Verde",
+    "Comoros",
+    "Madagascar",
+    "Mauritius",
+    "São Tomé and Príncipe",
+    "Seychelles",
+    "Zanzibar",
+  ],
+  programWide: [
+    "Implemented by IUCN with support from The Coca-Cola Foundation across seven African island states and ecosystems.",
+    "Builds circular plastics systems and recovery networks such as PlastiNetwork across island contexts.",
+    "Convenes multi-stakeholder platforms—including the October 2026 Zanzibar waste-picker platform hosted with ZEMA, ZNCC, and local authorities—to give informal waste actors formal representation.",
+  ],
+  zoafoContribution: [
+    "Translates waste-separation goals into day-to-day community habits, outreach, and local participation in Zanzibar.",
+    "Participates in the multi-partner Waste Segregation at Source (WSS) pilot alongside IUCN, ZEMA, local authorities, YOVIO, UTS, and Arena Recycling Industry.",
+    "Connects plastic-waste reduction with ZOAFO's broader mangrove restoration, marine biodiversity education, and agroforestry stewardship.",
+  ],
+};
+
+export const resultsUpdates = [
+  {
+    date: "December 2026",
+    category: "Organization & Governance",
+    attribution: "ZOAFO",
+    title: "Published updated Governing Board, Co-Founders, and Management Team profiles",
+    detail:
+      "Formalized ZOAFO's leadership structure spanning marine science, GIS, community mobilization in Pemba, and organizational governance.",
+  },
+  {
+    date: "October 2026",
+    category: "Program-wide Context",
+    attribution: "IUCN / IslandPlas",
+    title: "Zanzibar waste-picker platform launched at founding workshop in Unguja",
+    detail:
+      "Convened by IUCN under IslandPlas with ZEMA, ZNCC, local government authorities, and Coca-Cola Kwanza to establish a representative platform for waste pickers, buyers, and aggregation operators.",
+  },
+  {
+    date: "2025–2030",
+    category: "Strategic Plan & WSS Pilot",
+    attribution: "ZOAFO & Partners",
+    title: "Active alignment of WSS pilot tracking with five-year conservation programs",
+    detail:
+      "Community separation outreach and mangrove, species, and agroforestry work are underway; verified pilot tonnages and participant counts will be published only as measured evidence is validated.",
+  },
+];
+
+export const programLinks = [
+  { label: "Waste Segregation at Source (WSS)", href: "/wss" },
+  { label: "IslandPlas Context", href: "/islandplas" },
+  { label: "Mangrove Restoration", href: "/#programs" },
+  { label: "Species Awareness", href: "/#programs" },
+  { label: "Partnerships & Fundraising", href: "/#programs" },
+];
 
 export const siteLinks = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
-  { label: "Programs", href: "/#programs" },
+  { label: "WSS Pilot", href: "/wss" },
+  { label: "IslandPlas", href: "/islandplas" },
   { label: "Strategic plan", href: "/plan" },
   { label: "Leadership", href: "/team" },
   { label: "Contact", href: "/#contact" },
 ];
 
 export const explore = [
+  {
+    title: "Waste Segregation at Source (WSS)",
+    desc: "How ZOAFO and partners turn community waste separation into practical plastic recovery.",
+    href: "/wss",
+    image: "/images/programs/community-outreach.jpg",
+  },
+  {
+    title: "IslandPlas program context",
+    desc: "How ZOAFO's local work connects to the seven-island circular plastics initiative.",
+    href: "/islandplas",
+    image: "/images/pemba-aerial.jpg",
+  },
   {
     title: "About us",
     desc: "Our six objectives and the core values that guide everything we do.",
@@ -370,7 +510,7 @@ export const explore = [
     title: "Strategic plan",
     desc: "Goals, milestones, how we deliver the plan, and how we manage risk.",
     href: "/plan",
-    image: "/images/pemba-aerial.jpg",
+    image: "/images/programs/mangrove-restoration.jpg",
   },
   {
     title: "Our leadership",
