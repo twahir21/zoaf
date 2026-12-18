@@ -243,35 +243,35 @@ export interface LeadershipGroup {
 }
 
 export const leadershipIntro =
-  "At the Zan Ocean and Agro Forest Organization (ZOAFO), our leadership brings together diverse expertise in marine science, environmental conservation, sustainable agriculture, technology, community development and organisational management. Our team is committed to advancing ecosystem conservation, strengthening community resilience and promoting sustainable livelihoods across Zanzibar through strategic leadership, technical knowledge and meaningful community engagement.";
+  "At the Zan Ocean and Agro Forest Organization (ZOAFO), our leadership brings together expertise in marine science, environmental conservation, sustainable agriculture, technology and community development. Together, we work to protect Zanzibar’s ecosystems, strengthen community resilience and promote sustainable livelihoods.";
 
 export const leadershipGroups: LeadershipGroup[] = [
   {
     id: "governing-board",
     title: "Board of Directors / Governing Board",
     description:
-      "The Governing Board provides strategic oversight, governance and institutional guidance, ensuring that ZOAFO remains accountable to its mission, vision and organisational objectives.",
+      "The Governing Board provides strategic oversight and institutional guidance, helping ensure that ZOAFO remains accountable to its mission, vision and objectives.",
     members: [
-      {
-        name: "Sulemani Masoud Mohamed",
-        role: "Co-Founder | Member of the Governing Board",
-        bio: "Sulemani Masoud Mohamed is a Zanzibar-born marine biologist and conservationist with academic and professional experience in marine science, biodiversity conservation, nature-based solutions and community-led coastal resource management. He holds a Bachelor of Science in Aquaculture from Sokoine University of Agriculture (SUA), graduating in 2020, and a Master of Science in Marine Science from the University of Dar es Salaam, through the Institute of Marine Sciences (IMS) in Zanzibar. He previously worked with the Wildlife Conservation Society (WCS) Tanzania Marine Programme, contributing to marine biodiversity research, shark and ray conservation, coral reef monitoring, fisheries research and geospatial analysis for marine spatial planning. He currently serves as a Nature-based Solutions Officer with the International Union for Conservation of Nature (IUCN), working within the Tanga–Pemba Seascape and contributing to the regional ReSea Project (Regenerative Seascapes for People, Climate and Nature), with a focus on ecosystem-based resilience, mangrove, coral reef and seagrass ecosystems, community resilience and sustainable blue economy initiatives. As a Co-Founder and Member of ZOAFO's Governing Board, Sulemani contributes scientific knowledge, strategic guidance and practical conservation experience to the organisation's mission of protecting Zanzibar's marine and coastal ecosystems.",
-      },
-      {
-        name: "Shariff Assaa",
-        role: "Co-Founder | Member of the Governing Board",
-        bio: "Shariff Assaa is an Information Technology, Geospatial Information Systems (GIS) and programme management specialist holding a Bachelor's degree in Information Technology Application and Management from the State University of Zanzibar (SUZA). As a Co-Founder and Member of the Governing Board at ZOAFO, he contributes strategic leadership in leveraging technology, geospatial data and digital communication to advance environmental conservation, sustainable development and community impact. He gained practical field and technical experience through the Resilience Academy Internship Programme (2019–2020) and volunteer engagement in geospatial mapping initiatives with the Zanzibar Malaria Elimination Programme (ZAMEP). He has also undertaken specialised Data Science training organised by Vema Academy and Zindi Africa, and served as Programme Manager of the SUZA Multimedia and Animation Club, where he led digital communication initiatives and community awareness campaigns. Through his role at ZOAFO, Shariff contributes expertise in digital innovation, spatial data, information management and programme coordination, supporting evidence-based decision-making, environmental awareness and community engagement.",
-      },
       {
         name: "Dhahira Soud Abdi",
         role: "Co-Founder | Executive Director (CEO) | Member of the Governing Board",
         photo: "/images/team/dhahira-soud-abdi.jpg",
-        bio: "Dhahira Soud Abdi is the Co-Founder and Executive Director (CEO) of the Zan Ocean and Agro Forest Organization (ZOAFO), where she provides strategic leadership and oversees the organisation's overall direction, institutional development, daily operations and resource mobilisation. With international professional exposure across Tanzania, South Africa and the United Arab Emirates, Dhahira brings experience in business development, supply chain operations, stakeholder engagement, negotiations and partnership development. Her professional background includes managing cross-border business relationships, coordinating operational processes and building strategic relationships with diverse stakeholders. At ZOAFO, she applies this experience to strengthening the organisation's institutional capacity, developing strategic partnerships, mobilising resources and supporting the effective implementation of environmental conservation and sustainable development initiatives. As a Co-Founder and Member of the Governing Board, she contributes to the organisation's long-term vision and institutional governance while leading its day-to-day management as Executive Director, with a commitment to transparency, meaningful community engagement and sustainable impact across Zanzibar's marine, coastal and terrestrial ecosystems.",
+        bio: "Dhahira Soud Abdi is the Co-Founder and Executive Director of ZOAFO, providing strategic leadership and overseeing the organization’s direction, institutional development, daily operations and resource mobilization. Her professional experience across Tanzania, South Africa and the United Arab Emirates includes business development, supply chain operations, stakeholder engagement, negotiations and partnership building. At ZOAFO, she applies this experience to strengthen the organization, develop partnerships and support the implementation of environmental conservation and sustainable development initiatives.",
+      },
+      {
+        name: "Shariff Assaa",
+        role: "Co-Founder | Member of the Governing Board",
+        bio: "Shariff Assaa is an information technology, geospatial information systems (GIS) and programme management specialist. He holds a Bachelor’s degree in Information Technology Application and Management from the State University of Zanzibar (SUZA). His experience includes the Resilience Academy Internship Programme, geospatial mapping with the Zanzibar Malaria Elimination Programme, data science training, and managing digital communication initiatives at the SUZA Multimedia and Animation Club. At ZOAFO, he contributes to strategic leadership, digital innovation, spatial data and programme coordination.",
       },
       {
         name: "Jamila Said Hassan",
         role: "Co-Founder | Member of the Governing Board",
-        bio: "Jamila Said Hassan is a marine conservationist and Co-Founder of the Zan Ocean and Agro Forest Organization (ZOAFO), where she contributes to the organisation's strategic direction, governance and commitment to marine and coastal ecosystem conservation in Zanzibar. Alongside her leadership role at ZOAFO, Jamila serves as a Marine Field Research Assistant with the Wildlife Conservation Society (WCS) Tanzania Marine Programme in Zanzibar. Her professional work focuses on marine biodiversity protection, coral reef ecosystems, field-based conservation research and community-centred approaches to marine resource management. Her experience provides valuable scientific and practical perspectives on the challenges facing Zanzibar's marine ecosystems and the importance of engaging coastal communities in conservation efforts. As a Co-Founder and Member of the Governing Board, Jamila contributes to ZOAFO's long-term vision, institutional governance and strategic commitment to sustainable ocean management, ecosystem protection and a resilient blue economy.",
+        bio: "Jamila Said Hassan is a marine conservationist and Co-Founder of ZOAFO. She also serves as a Marine Field Research Assistant with the Wildlife Conservation Society (WCS) Tanzania Marine Programme in Zanzibar, where her work includes marine biodiversity, coral reef ecosystems and field-based conservation research. She brings scientific and practical experience to ZOAFO’s strategic direction and governance, supporting marine and coastal conservation and community-centred management of marine resources.",
+      },
+      {
+        name: "Sulemani Masoud Mohamed",
+        role: "Co-Founder | Member of the Governing Board",
+        bio: "Sulemani Masoud Mohamed is a Zanzibar-born marine biologist and conservationist with experience in marine science, biodiversity conservation and community-led coastal resource management. He holds a Bachelor of Science in Aquaculture from Sokoine University of Agriculture and a Master of Science in Marine Science from the University of Dar es Salaam’s Institute of Marine Sciences. His previous work with WCS Tanzania included marine biodiversity research, shark and ray conservation, coral reef monitoring and fisheries research. He currently serves as a Nature-based Solutions Officer with the International Union for Conservation of Nature (IUCN), contributing to ecosystem resilience and conservation initiatives in the Tanga–Pemba Seascape.",
       },
     ],
   },
@@ -281,13 +281,13 @@ export const leadershipGroups: LeadershipGroup[] = [
     members: [
       {
         name: "Abdalla Said Abdulla",
-        role: "Co-Founder | ZOAFO",
-        bio: "Abdalla Said Abdulla is a Co-Founder of the Zan Ocean and Agro Forest Organization (ZOAFO), bringing practical experience in marine research, sustainable agriculture and community-based environmental education to the organisation's mission of advancing ecosystem conservation and sustainable development in Zanzibar. Alongside his role at ZOAFO, Abdalla serves as a Marine Research Assistant with the Wildlife Conservation Society (WCS) Tanzania Marine Programme in Zanzibar, where his work involves shark and ray fisheries monitoring, training field research assistants and conducting marine conservation outreach activities in schools and coastal communities. He holds a Certificate and Diploma in General Agriculture from the Kizimbani Agricultural Training Institute in Zanzibar and has previous experience in agricultural extension services and farmer group organisation. His combined experience in marine ecosystems and agriculture reflects the integrated approach at the heart of ZOAFO, contributing practical field knowledge and community-focused perspectives to the organisation's work in marine conservation, agroforestry, sustainable agriculture and environmental awareness.",
+        role: "Co-Founder",
+        bio: "Abdalla Said Abdulla is a Co-Founder of ZOAFO with experience in marine research, sustainable agriculture and community environmental education. He serves as a Marine Research Assistant with the WCS Tanzania Marine Programme in Zanzibar, where his work includes shark and ray fisheries monitoring, training field research assistants and conducting conservation outreach in schools and coastal communities. He holds a Certificate and Diploma in General Agriculture from the Kizimbani Agricultural Training Institute and has experience in agricultural extension and farmer group organization.",
       },
       {
         name: "Abdulaziz Alawy Mussa",
-        role: "Co-Founder | ZOAFO",
-        bio: "Abdulaziz Alawy Mussa is a Tanzanian marine scientist and Co-Founder of the Zan Ocean and Agro Forest Organization (ZOAFO), bringing scientific, technical and policy experience in marine conservation and fisheries management to the organisation's mission of protecting Zanzibar's natural ecosystems. He previously served as Marine Programme Coordinator at the Wildlife Conservation Society (WCS) Tanzania and worked as a Conservation and Fisheries Officer within Zanzibar's Ministry of Blue Economy and Fisheries, gaining professional experience in marine conservation programming, fisheries management and sustainable marine resource use. Abdulaziz holds a Master's degree in Marine Science and a Bachelor's degree in Aquatic Conservation from the University of Dar es Salaam. He is currently pursuing a PhD in Applied Science at Saint Mary's University in Canada, focusing on environmental stewardship in Zanzibar's small-scale fisheries. As a Co-Founder, he contributes scientific knowledge, conservation experience and an understanding of fisheries governance to ZOAFO's strategic vision and its commitment to evidence-based conservation, sustainable fisheries and resilient coastal communities.",
+        role: "Co-Founder",
+        bio: "Abdulaziz Alawy Mussa is a Tanzanian marine scientist with experience in marine conservation and fisheries management. He previously served as Marine Programme Coordinator at WCS Tanzania and as a Conservation and Fisheries Officer within Zanzibar’s Ministry of Blue Economy and Fisheries. He holds a Master’s degree in Marine Science and a Bachelor’s degree in Aquatic Conservation from the University of Dar es Salaam, and is pursuing a PhD in Applied Science at Saint Mary’s University in Canada, focusing on environmental stewardship in Zanzibar’s small-scale fisheries.",
       },
     ],
   },
@@ -295,22 +295,22 @@ export const leadershipGroups: LeadershipGroup[] = [
     id: "management-team",
     title: "Management Team",
     description:
-      "The Management Team is responsible for coordinating and implementing ZOAFO's programmes, managing operational activities and translating the organisation's strategic objectives into practical conservation and community development initiatives.",
+      "The Management Team coordinates ZOAFO’s programmes and daily activities, translating the organization’s strategic objectives into practical conservation and community development initiatives.",
     members: [
       {
         name: "Salma Rashid Salum",
-        role: "Field and Community Coordinator – Pemba | Management Team",
-        bio: "Salma Rashid Salum is an environmental advocate, entrepreneur and community leader with extensive grassroots experience in coastal conservation, community mobilisation and blue economy initiatives in Pemba, Zanzibar. As the Field and Community Coordinator for ZOAFO, she leads field-level programme implementation, stakeholder engagement and community mobilisation across Pemba, ensuring that conservation initiatives respond to the needs and priorities of local communities. She has contributed to community-based environmental initiatives through her involvement as a Local Women Influencer in the ReSea Project, supported by IUCN, Mission Inclusion and Women Fund Tanzania Trust, where she has supported mangrove restoration activities, climate adaptation awareness campaigns and capacity-building workshops for young people and educators. Beyond environmental advocacy, Salma promotes women's economic empowerment through sustainable marine livelihoods and value-added seaweed enterprises. At ZOAFO, she connects the organisation's strategic objectives with practical community action in Pemba, promoting inclusive, community-led approaches to marine conservation, coastal resilience and sustainable livelihoods.",
+        role: "Field and Community Coordinator – Pemba",
+        bio: "Salma Rashid Salum is an environmental advocate, entrepreneur and community leader with grassroots experience in coastal conservation, community mobilization and blue economy initiatives in Pemba. As ZOAFO’s Field and Community Coordinator, she supports programme implementation, stakeholder engagement and community participation. She has contributed to mangrove restoration, climate adaptation awareness and capacity-building activities through her involvement as a Local Women Influencer in the ReSea Project. She also promotes women’s economic empowerment through sustainable marine livelihoods and seaweed enterprises.",
       },
       {
         name: "Halima Salum",
-        role: "Project Coordinator | Management Team",
-        bio: "Halima Salum is an aquatic science professional specialising in marine conservation, coral reef restoration and sustainable aquatic resource management. She holds a Bachelor of Science in Aquaculture and Aquatic Science from the University of Dodoma, with an academic background that supports her commitment to protecting marine ecosystems and promoting environmental sustainability across Zanzibar. Before joining ZOAFO, Halima gained practical field experience through her engagement with the Changuu Bawe Marine Conservation Area (CHABAMCA) and the Zanzibar Fisheries and Marine Research Institute, alongside volunteer engagement with the Sustainable Ocean Alliance. At ZOAFO, she serves as Project Coordinator, supporting the planning, coordination and implementation of community-driven environmental conservation projects. Her work focuses on strengthening marine ecosystem protection, supporting restoration initiatives and promoting climate resilience through practical conservation interventions and community participation.",
+        role: "Project Coordinator",
+        bio: "Halima Salum is an aquatic science professional specializing in marine conservation, coral reef restoration and sustainable aquatic resource management. She holds a Bachelor of Science in Aquaculture and Aquatic Science from the University of Dodoma. Her field experience includes engagement with the Changuu Bawe Marine Conservation Area and the Zanzibar Fisheries and Marine Research Institute, as well as volunteer work with the Sustainable Ocean Alliance. At ZOAFO, she supports the planning and implementation of community-driven conservation projects and marine restoration initiatives.",
       },
       {
         name: "Ahmada Hashir",
-        role: "Project Coordinator | Management Team",
-        bio: "Ahmada Hashir is an environmental professional specialising in marine conservation, marine mammal ecology and community-based environmental initiatives. He holds a Master of Science in Environmental Studies, specialising in Marine Environment and Marine Mammal Ecology, from the State University of Zanzibar (SUZA), as well as an Associate Degree in Agriculture from Sokoine University of Agriculture. At ZOAFO, Ahmada serves as a Project Coordinator, leading community engagement, environmental awareness and youth leadership initiatives focused on ocean conservation and climate resilience across Zanzibar. His work involves coordinating practical environmental programmes, including mangrove planting, beach clean-up campaigns and school garden initiatives, equipping young people with practical conservation skills and connecting them with environmental institutions. Before joining ZOAFO, he gained professional experience as a Marine Coordinator, monitoring dolphin tourism activities and coral reef health, and as a Research Assistant on marine mammal conservation projects. Through his technical knowledge and field experience, Ahmada contributes to ZOAFO's commitment to youth engagement, community participation and the conservation of Zanzibar's marine and coastal ecosystems.",
+        role: "Project Coordinator",
+        bio: "Ahmada Hashir is an environmental professional specializing in marine conservation, marine mammal ecology and community-based environmental initiatives. He holds a Master of Science in Environmental Studies, specializing in Marine Environment and Marine Mammal Ecology, from SUZA, and an Associate Degree in Agriculture from Sokoine University of Agriculture. At ZOAFO, he coordinates community engagement, environmental awareness and youth leadership initiatives, including mangrove planting, beach clean-ups and school gardens. His previous experience includes monitoring dolphin tourism and coral reef health, and assisting with marine mammal conservation research.",
       },
     ],
   },
@@ -487,6 +487,188 @@ export const siteLinks = [
   { label: "Contact", href: "/#contact" },
 ];
 
+export const aboutFoundations = [
+  {
+    title: "Multidisciplinary knowledge",
+    desc: "Integrating diverse fields—including Marine Science, Aquaculture, Forestry, Agriculture, Procurement, Social Sciences, and complementary disciplines—to address conservation and sustainable development.",
+    icon: BookIcon,
+  },
+  {
+    title: "Ecological interconnectedness",
+    desc: "Recognizing that oceans, forests, land, living organisms, and human activities form interconnected, mutually dependent systems.",
+    icon: GlobeIcon,
+  },
+  {
+    title: "Local identity and heritage",
+    desc: "Preserving Zanzibar's natural heritage, cultural traditions, local knowledge, and community identity.",
+    icon: HeartIcon,
+  },
+  {
+    title: "Community-centred conservation",
+    desc: "Treating communities not merely as project beneficiaries, but as active participants, knowledge holders, and partners in planning and implementing conservation.",
+    icon: UsersIcon,
+  },
+  {
+    title: "Balancing people and nature",
+    desc: "Ensuring conservation goals align with community needs, aspirations, livelihoods, and everyday realities.",
+    icon: SproutIcon,
+  },
+  {
+    title: "Youth as environmental stakeholders",
+    desc: "Recognizing young people not simply as future leaders, but as present-day resource users, decision-makers, and essential contributors to solutions.",
+    icon: LightbulbIcon,
+  },
+] as const;
+
+export const aboutWhoWeAre = {
+  taglines: [
+    "Connecting Nature, People and Knowledge.",
+    "Conservation rooted in nature, culture and community.",
+    "Born in Zanzibar. Inspired by nature. Driven by people. Committed to a sustainable future.",
+  ],
+  lead: "We believe that conservation begins with understanding nature, listening to people and recognizing the connections that sustain life.",
+  paragraphs: [
+    "Zan Ocean and Agro Forest Organization (ZOAFO) is a Zanzibar-born environmental and sustainable development organization established in 2020 by a group of young people from Zanzibar with diverse academic and professional backgrounds, united by a shared commitment to environmental conservation and sustainable development.",
+    "Our founding vision emerged from recognizing the interconnected nature of Zanzibar's ecosystems. As an island environment, its oceans, coastal landscapes, forests, agricultural systems and communities are closely connected. The well-being of one is inseparable from the health of the others.",
+    "We envisioned an organization that brings together knowledge, expertise and perspectives from different disciplines to address environmental challenges through a holistic and interdisciplinary approach.",
+    "However, we believe that understanding ecosystems requires more than scientific knowledge alone. It also requires understanding the people who have lived alongside these environments for generations, the cultures that have shaped their relationship with nature, and the social and economic realities that influence how natural resources are used and managed.",
+    "This belief forms the foundation of ZOAFO.",
+  ],
+  quote:
+    "Conservation should not be something we impose on communities, but something we build with them. Their knowledge, their voices, their culture and their aspirations are not separate from conservation; they are fundamental to its success.",
+};
+
+export const aboutPhilosophy = {
+  title: "Conservation begins with people and nature",
+  paragraphs: [
+    "For us, conservation is not simply about protecting natural resources; it is about understanding the relationship between people and the environment they depend on.",
+    "We believe that Zanzibar's natural heritage cannot be sustainably protected without recognizing the cultural identity, traditional knowledge, values, aspirations and lived experiences of its people.",
+    "Local communities are not merely beneficiaries of conservation initiatives. They are knowledge holders, resource users, custodians of local heritage and essential partners in shaping sustainable solutions.",
+    "Their voices, concerns, experiences and aspirations must therefore be at the centre of conservation planning and decision-making.",
+    "We believe in listening before designing interventions, living alongside communities to understand their realities, and working with them to identify solutions that balance ecological priorities with social, cultural and economic needs.",
+    "Conservation must speak the language of the people, reflect their realities and respect the relationship they have built with their natural environment.",
+  ],
+  closing:
+    "We do not believe in conservation for communities without communities. We believe in conservation with communities, shaped by their knowledge, participation and aspirations.",
+  pillars: [
+    {
+      label: "Nature",
+      desc: "Understanding ecological connectivity, biodiversity and the interdependence of natural systems.",
+    },
+    {
+      label: "People",
+      desc: "Recognizing local heritage, traditional knowledge, cultural values, livelihoods and community aspirations.",
+    },
+    {
+      label: "Knowledge",
+      desc: "Integrating scientific disciplines, social sciences, local knowledge and practical expertise.",
+    },
+  ],
+  outcomeTitle: "Inclusive and Sustainable Conservation",
+  outcomeDesc: "Where ecological integrity and community well-being advance together.",
+};
+
+export const aboutIdentityWords = [
+  {
+    word: "Listen.",
+    swahili: "Sikiliza jamii.",
+    desc: "Understand the voices, experiences, knowledge and aspirations of the people.",
+  },
+  {
+    word: "Connect.",
+    swahili: "Unganisha maarifa na mifumo ya ikolojia.",
+    desc: "Bring disciplines, communities and environmental systems together.",
+  },
+  {
+    word: "Conserve.",
+    swahili: "Hifadhi kwa pamoja.",
+    desc: "Develop conservation solutions that respect nature, people and local heritage.",
+  },
+] as const;
+
+export const aboutDisciplines = {
+  title: "Bringing disciplines together for conservation",
+  badge: "People-centred, culturally grounded & interdisciplinary conservation",
+  disciplines: [
+    "Marine Science",
+    "Aquaculture",
+    "Forestry",
+    "Agriculture",
+    "Environmental Management",
+    "Social Sciences",
+    "Procurement",
+  ],
+  paragraphs: [
+    "Environmental challenges are complex and interconnected. Addressing them requires more than a single area of expertise.",
+    "ZOAFO embraces a multidisciplinary approach that brings together scientific, environmental, social, economic and professional knowledge to understand and address these challenges.",
+    "Our approach recognizes the importance of disciplines such as Marine Science, Aquaculture, Forestry, Agriculture, Environmental Management, Social Sciences, Procurement and other complementary fields.",
+    "By connecting these different perspectives, we seek to bridge the gap between environmental science, community realities, resource governance and practical implementation.",
+    "We believe that effective conservation requires not only understanding ecosystems, but also understanding human behaviour, resource-use patterns, institutional systems, local economies and the practical mechanisms needed to deliver sustainable solutions.",
+  ],
+};
+
+export const aboutYouth = {
+  title: "Placing young people at the centre",
+  paragraphs: [
+    "We recognize young people as among the most important stakeholders in environmental sustainability.",
+    "In Zanzibar, young people are actively involved in activities that depend directly on natural resources, including fishing, agriculture, tourism and other coastal and land-based livelihoods.",
+    "They are not simply future generations who will inherit our natural resources; they are present-day users, decision-makers, innovators and potential leaders in conservation.",
+    "For example, young people make up a significant proportion of those directly involved in everyday fishing activities. Their realities, economic needs, knowledge and aspirations must be understood and considered in conservation efforts.",
+    "At ZOAFO, we believe that meaningful conservation cannot be achieved by excluding or overlooking the very people whose livelihoods are closely connected to natural resources.",
+    "We therefore seek to promote youth participation, leadership, knowledge-sharing, innovation and meaningful involvement in sustainable resource management.",
+  ],
+};
+
+export const thematicAreas = [
+  {
+    number: "01",
+    title: "Marine and Coastal Conservation",
+    desc: "Protecting marine and coastal ecosystems while recognizing the livelihoods, knowledge and cultural connections of coastal communities.",
+    icon: WavesIcon,
+    image: "/images/hero-dolphin.jpg",
+    imageAlt: "Dolphins swimming in clear coastal waters off Zanzibar",
+  },
+  {
+    number: "02",
+    title: "Agroforestry and Food Security",
+    desc: "Promoting sustainable land management, biodiversity, resilient food systems and community livelihoods.",
+    icon: TreeIcon,
+    image: "/images/pemba-aerial.jpg",
+    imageAlt: "Dense green forest and tidal creeks across Pemba Island",
+  },
+  {
+    number: "03",
+    title: "Climate Change and Clean Energy",
+    desc: "Strengthening climate resilience and supporting sustainable energy transitions that respond to local needs.",
+    icon: SproutIcon,
+    image: "/images/programs/mangrove-restoration.jpg",
+    imageAlt: "Mangrove trees storing coastal carbon along clear tidal waters",
+  },
+  {
+    number: "04",
+    title: "Waste Management and Circular Economy",
+    desc: "Advancing sustainable waste practices, resource recovery and community participation in circular solutions.",
+    icon: RecycleIcon,
+    image: "/images/programs/community-outreach.jpg",
+    imageAlt: "Community volunteers collecting coastal waste into sorting bags",
+  },
+  {
+    number: "05",
+    title: "Gender and Youth Empowerment",
+    desc: "Promoting inclusive leadership and meaningful participation of women and young people in environmental stewardship and sustainable development.",
+    icon: UsersIcon,
+    image: "/images/programs/organizational-development.jpg",
+    imageAlt: "Community training and leadership workshop session in Zanzibar",
+  },
+] as const;
+
+export const aboutCommitment = [
+  "Our work is guided by the understanding that environmental sustainability and human well-being must advance together.",
+  "Through our five interconnected thematic areas, we seek to contribute to healthier ecosystems, more resilient communities, sustainable livelihoods and inclusive development.",
+  "While our roots and initial geographical focus are in Zanzibar, our vision extends beyond the islands. We aspire to expand our work across mainland Tanzania and internationally, sharing knowledge, strengthening partnerships and contributing to broader conservation and sustainable development efforts.",
+  "We envision a future where nature is protected, local heritage is respected, communities are empowered and young people are actively shaping the sustainability of the resources upon which we all depend.",
+];
+
 export const explore = [
   {
     title: "Waste Segregation at Source (WSS)",
@@ -502,7 +684,7 @@ export const explore = [
   },
   {
     title: "About us",
-    desc: "Our six objectives and the core values that guide everything we do.",
+    desc: "Our people-centred philosophy, five thematic areas, six objectives, and core values.",
     href: "/about",
     image: "/images/mangroves.jpg",
   },

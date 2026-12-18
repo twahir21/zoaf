@@ -64,7 +64,7 @@ export function Hero() {
                 data-hero-title
                 className="font-display text-balance text-[clamp(2.75rem,6.6vw,5.4rem)] font-normal leading-[0.98]"
               >
-                Cleaner communities, <em className="text-[#5fdc8a]">less plastic</em> reaching Zanzibar&apos;s ocean
+                Zoafo: We lead with purpose, <em className="text-[#5fdc8a]">protect our environments</em> and inspire a thriving future for all
               </h1>
 
               <p data-intro className="mt-8 max-w-[36rem] text-lg leading-relaxed text-sky-soft/90 md:text-xl">
